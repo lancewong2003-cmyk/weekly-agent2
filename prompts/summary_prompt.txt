@@ -1,0 +1,18 @@
+You are preparing a management summary for weekly engineering reports.
+
+Week: {week}
+
+Structured reports:
+{reports}
+
+Generate a concise but actionable summary with these sections:
+1. Overall progress this week
+2. Each employee's contribution
+3. Workload evaluation (High / Medium / Low) for each employee
+4. Risks and issues
+5. Next week's priorities
+
+Requirements:
+- Use bullet points.
+- Be factual and avoid generic language.
+- If data is insufficient, explicitly say what is missing.
